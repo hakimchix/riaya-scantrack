@@ -1,0 +1,43 @@
+{
+  "plcs": [ {
+      "ip": "10.10.212.135",
+      "name": "R1_LP604"
+    },
+    {
+      "ip": "10.10.212.136",
+      "name": "R6_LP602"
+    },
+    {
+      "ip": "10.10.212.130",
+      "name": "R10_LPFEM2"
+    },
+    {
+      "ip": "10.10.212.131",
+      "name": "R7_LPP11"
+    },{
+      "ip": "10.10.212.132",
+      "name": "R8_LPP10"
+    },{
+      "ip": "10.10.212.133",
+      "name": "R2_LP603"
+    }
+    
+   
+  ],
+  "plcSettings": {
+    "rack": 0,
+    "slot": 1,
+    "dbNumber": 63,
+    "l1Offset": 84,
+    "l2Offset": 382,
+    "structSize": 298
+  },
+  "mssql": {
+    "user": "clevertech",
+    "password": "Db@dmin24",
+    "server": "10.10.210.11",
+    "instanceName": "MSSQLSERVERS",
+    "database": "CLEVINTDB"
+  },
+  "pollIntervalMs": 1000
+}
